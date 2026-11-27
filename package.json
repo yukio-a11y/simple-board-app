@@ -1,0 +1,16 @@
+{
+  "name": "simple-board-app",
+  "version": "1.0.0",
+  "description": "ログイン機能つきのシンプルな掲示板Webアプリケーション（Node.js / Express）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
